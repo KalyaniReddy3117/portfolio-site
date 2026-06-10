@@ -1,0 +1,46 @@
+*{margin: 0; padding: 0; box-sizing: border-box;}
+
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: yellow;
+}
+header{
+    background: greenyellow;
+    color:#007bff;
+    text-align: center;
+    padding: 50px;
+}
+section {
+    padding: 40px;
+}
+h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.skills ul {
+    list-style: none;
+}
+.skills li {
+    display: inline-block;
+    background: #007bff;
+    color: white;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 5px;
+}
+.project-card {
+    background: pink;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
